@@ -28,6 +28,9 @@ if uploaded_file:
             with st.spinner("Thinking..."):
                 prompt = f"""
                 Answer the question using only the PDF text below:
+                If the answer is not in the PDF, say exactly: "This information is not in the PDF."
+                Do not guess. Do not use outside knowledge.
+                Give exact numbers and names as they appear in the PDF.
                 {pdf_text}
 
                 Question: {question}
